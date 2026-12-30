@@ -1,4 +1,4 @@
-import{At as e,Mt as t,Ot as n,jt as r,kt as i}from"./index-DeqYn-Ys.js";var a=`revma-lab`,o=Object.keys(e),s=()=>o.filter(t=>r[t]!==e[t].def);function c(){try{localStorage.setItem(a,JSON.stringify(Object.fromEntries(s().map(e=>[e,r[e]]))))}catch{}}var l=t=>{let{min:n,max:r,step:a}=e[t];return`
+import{At as e,Mt as t,Ot as n,jt as r,kt as i}from"./index-CTTK0OwB.js";var a=`revma-lab`,o=Object.keys(e),s=()=>o.filter(t=>r[t]!==e[t].def);function c(){try{localStorage.setItem(a,JSON.stringify(Object.fromEntries(s().map(e=>[e,r[e]]))))}catch{}}var l=t=>{let{min:n,max:r,step:a}=e[t];return`
     <label for="lab-${t}">${i.lab.dials[t]}</label>
     <output id="lab-${t}-value" for="lab-${t}"></output>
     <input id="lab-${t}" type="range" min="${String(n)}" max="${String(r)}" step="${String(a)}">`};function u(u,d){(function(){try{let t=JSON.parse(localStorage.getItem(a)??`null`);if(typeof t!=`object`||!t)return;for(let n of o){let i=Object.hasOwn(t,n)?t[n]:void 0;typeof i==`number`&&i>=e[n].min&&i<=e[n].max&&(r[n]=i)}}catch{}})();let f=document.createElement(`section`);f.id=`lab`,f.setAttribute(`aria-label`,i.lab.title),f.innerHTML=`
