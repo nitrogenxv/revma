@@ -1,5 +1,5 @@
-const VERSION = '45bd314c734e9d73';
-const FILES = [["apple-touch-icon.png","sha256-VexAmMrd3OuNUAdwnFMOVDKXvSsWUP/uEztSspxrAfE="],["assets/CanvasPool-CyVLbi57.js","sha256-1eAYwHTuiFBIWcOoSKV3mgHkebcyHsWCPFQR0JbbLK8="],["assets/CanvasRenderer-CdG9OwiQ.js","sha256-2/stw/HE9ntxy/5B4MRatfMI6yG317ZiwNlhSdUP35s="],["assets/RenderTargetSystem-DIsV0j9d.js","sha256-h0Jn/0dvo109QgxUqfaJiQi1jP7H3YA644DFuwNs9/k="],["assets/WebGLRenderer-BPT4sN19.js","sha256-cqIixmauVVBR8QtL8ZU1jSu6c+Xvej56dJLvZR5uy6g="],["assets/WebGPURenderer-CtUewkLl.js","sha256-yO9sXzQn/0tF6dCBaSLLHSMXugkWRZHJ0a2jvQo6fT8="],["assets/browserAll-g9wdH8a4.js","sha256-nD2dri2VI4qg6AjnnClD5SMa/gTl/2O5u3muRzf648w="],["assets/canvasUtils-CUzclXkc.js","sha256-qenfLkVIj1OlddiZHrmBaNXfrktd91E3vjXsF1bS5QI="],["assets/getTexelRangeBoxes-BR3q1f0l.js","sha256-EcKFAJYmLRJ7bZUlPfqrQp5sQyxg0vQGC6LagY+hn/U="],["assets/index-BKDQVIH8.css","sha256-1borPfpzmE2JXo+c09l6zwBmay26NBdgRt/r1pED9M0="],["assets/index-BNlod0zw.js","sha256-dLW4SPdC0UycSsnTaOA23eTADuj6u1fVSDYYOmZEjVE="],["assets/init-Cs7QN6gu.js","sha256-clfN9l8aQ5TI3df0QnYAL4zG0GKGAejPBEy6S1RoJNM="],["assets/lab-BKA0Kwob.js","sha256-46zFptfNvy8rRz3BwnglVKgxgR7/1jwKYVzhVzXG/ao="],["assets/lab-BgDZFEQc.css","sha256-ugG6jyaaMWVRUfvcgZ3g9c/WRwssrLh2g5accF96Zlw="],["assets/webworkerAll-B2eyo4Vf.js","sha256-6F2uBnCC2LNIckTPtYpqSv2/UOKYmNOsT1fJHwV9TGY="],["icon-192.png","sha256-Fzk8WtcPfLIEgyIcuLXdnV0UGF8VxmEtt4nK4mlbS9I="],["icon-512.png","sha256-AeGQ5+OeNDEsbsiX6vSvsxcx5G/eEFTAAoD5HSKkANM="],["icon.svg","sha256-wBjklMutq+vU3AojPdh5GD235k4dBe/cYrejQEL/jdA="],["index.html","sha256-Lep1xf1YCWK26p2kIen4ljwkeacgYw9bFsit8uQ0Ui0="],["levels.json?v=edcdcc72","sha256-7c3MctGLKrHb6iftIIQihoiJRK3CZRZk45DBjlFQdhU="],["manifest.webmanifest","sha256-r5WUK8z+3u+2JVVnmpbl3pvHhf4UOY1Q/7s57gR3ii4="]];
+const VERSION = '9ff2c7e8b2705b25';
+const FILES = [["apple-touch-icon.png","sha256-VexAmMrd3OuNUAdwnFMOVDKXvSsWUP/uEztSspxrAfE="],["assets/CanvasPool-lkFcsDJE.js","sha256-vD4tVz+j+4MSDrfenQgNr0IeulSST7X0ZspEmYd+kxY="],["assets/CanvasRenderer-D0JZ-pjI.js","sha256-8br5WHAMG4cUxnkRBdEDm7to+HzAtUUAfL4cz2oTNQ4="],["assets/RenderTargetSystem-BhZ6h15L.js","sha256-OWTEbWMjmAyrQW14Ai7Hm7Hel99xdWJpqq2wXgF50zQ="],["assets/WebGLRenderer-Drim13WF.js","sha256-n6KQajL6PG35I7zxOI/VybE0GQDh8eZgwmbYrCrxAlQ="],["assets/WebGPURenderer-V-u9yZUe.js","sha256-L94T4MDWBo7p4q68cXhts+U8dLLataB9vUytfrdHnfE="],["assets/browserAll-BbLQXU8M.js","sha256-nhFi0EK0EwARXivmb78kDZ7MJyEgJWCi8Xu352K+SCQ="],["assets/canvasUtils-C-EbNozP.js","sha256-YFuh5RopnaWmzMTrGQqDstVkDKGW8PDEGfy3CyPonAE="],["assets/getTexelRangeBoxes-DdRRXxK_.js","sha256-MukldGIgWQDwpOFIKTsaQ8Wn9L5ofkJXycKGpnyQiyg="],["assets/index-BW-UeQWO.css","sha256-oq+3dbLNhwobMgRsphwJ8Sxqh5py95nTHzpQtXqcNOM="],["assets/index-C0YIcxxI.js","sha256-R+JcuAwTAWAYz3fBuamO9i7fsZv/nv+e7lxx7y0WP08="],["assets/init-DR8W-e4d.js","sha256-CV4j6N//1lrr7zPHvYPmNNMY5ZdLAntlFUWYFXPSmVc="],["assets/lab-BgDZFEQc.css","sha256-ugG6jyaaMWVRUfvcgZ3g9c/WRwssrLh2g5accF96Zlw="],["assets/lab-DcilMxqM.js","sha256-hxsucQdhU3Iy+yGaD3eXE4Jjn9Z/xro8zDaPhC1M35A="],["assets/webworkerAll-BgHzJcV_.js","sha256-mlZEHtJ5dHKpb74QGTZnx9SxMc4S/8zzRZXpPr65yG8="],["icon-192.png","sha256-Fzk8WtcPfLIEgyIcuLXdnV0UGF8VxmEtt4nK4mlbS9I="],["icon-512.png","sha256-AeGQ5+OeNDEsbsiX6vSvsxcx5G/eEFTAAoD5HSKkANM="],["icon.svg","sha256-wBjklMutq+vU3AojPdh5GD235k4dBe/cYrejQEL/jdA="],["index.html","sha256-F+sV5VHREM7We2vsH0V77JDXtk3fGzvFPUEKmZQTgZc="],["levels.json?v=edcdcc72","sha256-7c3MctGLKrHb6iftIIQihoiJRK3CZRZk45DBjlFQdhU="],["manifest.webmanifest","sha256-r5WUK8z+3u+2JVVnmpbl3pvHhf4UOY1Q/7s57gR3ii4="]];
 // The service worker: the whole build in one cache, so the game starts with no network.
 //
 // Around a reopening, WebKit can have the old and the new worker both at work: either one may be asked for the files of
@@ -25,7 +25,10 @@ async function install() {
   try {
     await Promise.all(
       FILES.map(async ([path, integrity]) => {
-        const response = await fetch(path, { cache: 'reload', integrity });
+        // A missing file and a wrong one both fail as a bare TypeError: the name of the file goes with it.
+        const response = await fetch(path, { cache: 'reload', integrity }).catch((error) => {
+          throw new Error(`${path}: ${error.name}`);
+        });
         if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
         // Safari refuses a redirected response as the answer to a navigation.
         await cache.put(path, response.redirected ? new Response(response.body, response) : response);
@@ -37,17 +40,41 @@ async function install() {
   }
 }
 
+/** Tells every page how filling the cache went: '' or the short name of what went wrong. */
+async function tell(error) {
+  const offline = !error ? '' : error.name === 'Error' ? error.message : error.name;
+  for (const client of await clients.matchAll({ type: 'window', includeUncontrolled: true })) client.postMessage({ offline });
+}
+
 // No skipWaiting here: an update waits until the game is closed, or until the page asks for it.
 addEventListener('install', (event) => {
-  event.waitUntil(install());
+  event.waitUntil(
+    install().catch(async (error) => {
+      await tell(error);
+      throw error;
+    }),
+  );
 });
 
 const find = (name, key) => caches.match(key, { cacheName: name, ignoreVary: true }); // never creates a cache
 const others = async () => (await caches.keys()).filter((n) => n.startsWith(PREFIX) && n !== NAME);
 
+/** Marks this version's cache as one that was in use just now. */
+const stamp = async () => (await caches.open(NAME)).put(STAMP, new Response(String(Date.now())));
+
+/** The refill that is running, if any: a second one would fetch everything again, and could delete what the first writes. */
+let filling;
+/** An emptied cache is filled and stamped again, or the next version's tidy() would take it for one that never ran. */
+const refill = () =>
+  (filling ??= install()
+    .then(stamp)
+    .finally(() => {
+      filling = undefined;
+    }));
+
 /** Deletes the old caches, all but the one that was active before this one: its pages may still be loading. */
 async function tidy() {
-  await (await caches.open(NAME)).put(STAMP, new Response(String(Date.now())));
+  await stamp();
   if (registration.installing) return; // its cache is being filled; the next activation tidies
   const old = await others();
   const stamps = await Promise.all(old.map(async (name) => Number((await (await find(name, STAMP))?.text()) ?? 0)));
@@ -60,9 +87,11 @@ addEventListener('activate', (event) => {
   event.waitUntil(tidy().then(() => clients.claim()));
 });
 
-// The page asks for the waiting version. It has made sure that no other window of the game is open (offline.ts).
+// 'apply': the page asks for the waiting version. It has made sure that no other window of the game is open (offline.ts).
+// 'refill': the page has found the cache emptied, which iOS can do under a worker that stays.
 addEventListener('message', (event) => {
   if (event.data === 'apply') event.waitUntil(skipWaiting());
+  if (event.data === 'refill') event.waitUntil(refill().then(() => tell(), tell));
 });
 
 addEventListener('fetch', (event) => {
